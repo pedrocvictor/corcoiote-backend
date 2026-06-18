@@ -1,0 +1,5 @@
+pre-commit:
+  comands:
+     biome:
+      run: npx biome check --write .
+      stage_fixed: true
